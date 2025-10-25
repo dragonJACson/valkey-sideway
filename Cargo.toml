@@ -1,0 +1,8 @@
+[package]
+name = "valkey-sideway"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+sideway = { git = "https://github.com/RDMA-Rust/sideway.git", branch = "dev/no-lifetime-mark" }
+anyhow = "1"
