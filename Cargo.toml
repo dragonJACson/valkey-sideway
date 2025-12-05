@@ -4,5 +4,14 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-sideway = { git = "https://github.com/RDMA-Rust/sideway.git", branch = "dev/no-lifetime-mark" }
+sideway = { git = "https://github.com/RDMA-Rust/sideway.git", branch = "dev/cq-event" }
 anyhow = "1"
+zerocopy = { version = "0.8", features = ["derive"] }
+memmap2 = "0.9"
+log = "0.4"
+clap = { version = "4.5", features = ["derive"] }
+indicatif = "0.18"
+env_logger = "0.11"
+hdrhistogram = "7.5"
+rand = "0.9"
+libc = "0.2"
